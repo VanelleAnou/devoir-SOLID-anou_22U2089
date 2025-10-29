@@ -1,0 +1,9 @@
+package DIP.apres;
+
+public class MongoDBDatabase implements Database{
+    @Override
+    public void save(String data){
+        System.out.println("Saving to mongodb: "+data);
+    }
+
+}
